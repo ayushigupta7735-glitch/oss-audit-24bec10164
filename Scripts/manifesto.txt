@@ -1,0 +1,6 @@
+----- Open Source Manifesto -----
+Date: 30 March 2026
+
+I believe open source stands for NO restriction.
+Tools like Whatsapp empower developers worldwide.
+I aim to build Home and share it freely with others.
